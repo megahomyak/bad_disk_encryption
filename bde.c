@@ -24,5 +24,7 @@ int main(void) {
     assert(read(arr, seed, 1) == 123);
     assert(arr[0] != arr[1]);
     assert(read(arr, seed, 0) == read(arr, seed, 1));
+    write(arr, seed, 2, 123);
+    assert(arr[2] - arr[1] != arr[1] - arr[0]);
     return 0;
 }
